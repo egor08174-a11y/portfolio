@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Егор Корепин — портфолио студента-радиотехника</title>
+  <meta name="description" content="Сайт-портфолио Егора Корепина, студента ГУАП (11.03.01 Радиотехника): учебные проекты, навыки и контакты.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="logo" href="#home" aria-label="На главную">
+      <img src="img/logo.svg" alt="" width="36" height="36">
+      <span>Егор Корепин</span>
+    </a>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="menu" aria-label="Основное меню">
+      <a href="#home">Главная</a>
+      <a href="#about">Обо мне</a>
+      <a href="#portfolio">Портфолио</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- ГЛАВНАЯ -->
+  <section class="hero" id="home">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <p class="hero__label">Студент ГУАП · 11.03.01 Радиотехника</p>
+        <h1>Привет! Я Егор&nbsp;Корепин</h1>
+        <p class="hero__lead">Учусь на первом курсе Санкт-Петербургского государственного университета
+          аэрокосмического приборостроения. Здесь собраны мои учебные проекты: от расчётов в
+          электронных таблицах до презентаций и отчётов по ГОСТ.</p>
+        <div class="hero__buttons">
+          <a class="btn" href="#portfolio">Смотреть работы</a>
+          <a class="btn btn--ghost" href="#contacts">Написать мне</a>
+        </div>
+      </div>
+      <div class="hero__photo">
+        <picture>
+          <source type="image/webp" srcset="img/photo-300.webp 300w, img/photo.webp 600w" sizes="(max-width: 700px) 220px, 360px">
+          <img src="img/photo.jpg" alt="Егор Корепин у Адмиралтейства в Санкт-Петербурге" width="600" height="600">
+        </picture>
+      </div>
+    </div>
+    <svg class="hero__wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,64 C240,120 480,0 720,48 C960,96 1200,24 1440,64 L1440,120 L0,120 Z"/>
+    </svg>
+  </section>
+
+  <!-- ОБО МНЕ -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section__title">Обо мне</h2>
+      <div class="about">
+        <div class="about__text">
+          <p>До университета я занимался робототехникой: собирал и программировал роботов,
+            разбирался, как датчики, моторы и микроконтроллеры работают вместе. Именно отсюда
+            появился интерес к электронике, и я выбрал радиотехнику — мне интересно, как устроены
+            устройства, которые передают информацию без проводов: от смартфона и Wi-Fi-роутера
+            до спутниковой связи.</p>
+          <p>Сейчас, помимо учёбы, я регулярно занимаюсь в тренажёрном зале: спорт помогает
+            держать режим, ставить цели и доводить начатое до конца — это пригождается и в учёбе.</p>
+          <p>На курсе «Информатика. Основы цифровой грамотности» я научился обрабатывать данные
+            в Excel, оформлять техническую документацию по ГОСТ, искать и проверять информацию,
+            готовить презентации и выступать с докладами. Этот сайт я сверстал вручную на HTML, CSS
+            и JavaScript — без конструкторов и шаблонов.</p>
+        </div>
+        <ul class="skills" aria-label="Навыки">
+          <li class="skill">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v18H3zM3 9h18M9 3v18"/></svg>
+            <div><b>Excel</b><span>формулы, абсолютные ссылки, диаграммы</span></div>
+          </li>
+          <li class="skill">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h9l5 5v15H6zM14 2v6h6M9 13h8M9 17h8"/></svg>
+            <div><b>Документы по ГОСТ</b><span>стили, автосодержание, формулы</span></div>
+          </li>
+          <li class="skill">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v12H3zM8 20h8M12 16v4"/></svg>
+            <div><b>Презентации</b><span>фирменный шаблон ГУАП, доклад</span></div>
+          </li>
+          <li class="skill">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7zM9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/></svg>
+            <div><b>Робототехника</b><span>датчики, моторы, микроконтроллеры</span></div>
+          </li>
+          <li class="skill">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>
+            <div><b>Вёрстка</b><span>HTML, CSS Grid, адаптивность</span></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПОРТФОЛИО (ГАЛЕРЕЯ) -->
+  <section class="section section--alt" id="portfolio">
+    <div class="container">
+      <h2 class="section__title">Портфолио</h2>
+      <p class="section__lead">Учебные работы 2026 года. Нажмите на карточку, чтобы открыть изображение крупнее.</p>
+      <div class="gallery">
+        <figure class="card">
+          <a href="img/lr3-chart-960.jpg" class="card__link">
+            <picture>
+              <source type="image/webp" srcset="img/lr3-chart-480.webp 480w, img/lr3-chart-960.webp 960w" sizes="(max-width: 600px) 100vw, 33vw">
+              <img src="img/lr3-chart-480.jpg" alt="Круговая диаграмма распределения студентов по среднему баллу" loading="lazy" width="480" height="314">
+            </picture>
+          </a>
+          <figcaption><b>Анализ успеваемости в Excel</b>Формулы, абсолютные ссылки и круговая диаграмма</figcaption>
+        </figure>
+        <figure class="card">
+          <a href="img/lr3-hist-960.jpg" class="card__link">
+            <picture>
+              <source type="image/webp" srcset="img/lr3-hist-480.webp 480w, img/lr3-hist-960.webp 960w" sizes="(max-width: 600px) 100vw, 33vw">
+              <img src="img/lr3-hist-480.jpg" alt="Гистограмма средних баллов по предметам" loading="lazy" width="480" height="314">
+            </picture>
+          </a>
+          <figcaption><b>Гистограмма по предметам</b>Средний балл группы по четырём дисциплинам</figcaption>
+        </figure>
+        <figure class="card">
+          <a href="img/lr4-report-960.jpg" class="card__link">
+            <picture>
+              <source type="image/webp" srcset="img/lr4-report-480.webp 480w, img/lr4-report-960.webp 960w" sizes="(max-width: 600px) 100vw, 33vw">
+              <img src="img/lr4-report-480.jpg" alt="Страница отчёта, оформленного по ГОСТ 7.32-2017" loading="lazy" width="480" height="679">
+            </picture>
+          </a>
+          <figcaption><b>Отчёт по ГОСТ 7.32-2017</b>Шаблон ГУАП, автосодержание, таблицы и формулы</figcaption>
+        </figure>
+        <figure class="card">
+          <a href="img/lr5-title-960.jpg" class="card__link">
+            <picture>
+              <source type="image/webp" srcset="img/lr5-title-480.webp 480w, img/lr5-title-960.webp 960w" sizes="(max-width: 600px) 100vw, 33vw">
+              <img src="img/lr5-title-480.jpg" alt="Титульный слайд презентации «ИИ-ассистенты нового поколения»" loading="lazy" width="480" height="270">
+            </picture>
+          </a>
+          <figcaption><b>Презентация «ИИ-ассистенты»</b>7 слайдов в фирменном стиле ГУАП</figcaption>
+        </figure>
+        <figure class="card">
+          <a href="img/lr5-chart-960.jpg" class="card__link">
+            <picture>
+              <source type="image/webp" srcset="img/lr5-chart-480.webp 480w, img/lr5-chart-960.webp 960w" sizes="(max-width: 600px) 100vw, 33vw">
+              <img src="img/lr5-chart-480.jpg" alt="Слайд с диаграммой роста аудитории ChatGPT" loading="lazy" width="480" height="270">
+            </picture>
+          </a>
+          <figcaption><b>Слайд с аналитикой</b>Рост аудитории ИИ-ассистентов в 2023–2025 гг.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ И ФОРМА -->
+  <section class="section" id="contacts">
+    <div class="container contacts">
+      <div>
+        <h2 class="section__title">Контакты</h2>
+        <p class="section__lead">Открыт для учебных проектов, хакатонов и командной работы. Напишите мне
+          через форму или по контактам ниже.</p>
+        <ul class="contacts__list">
+          <li><a href="tel:+79080550187">+7 (908) 055-01-87</a></li>
+          <li><a href="mailto:egor08.174@gmail.com">egor08.174@gmail.com</a></li>
+        </ul>
+      </div>
+      <form class="form" id="feedback" novalidate>
+        <label>Имя
+          <input type="text" name="name" required autocomplete="name" placeholder="Как к вам обращаться">
+        </label>
+        <label>Email
+          <input type="email" name="email" required autocomplete="email" placeholder="name@example.ru">
+          <small class="form__error" data-for="email"></small>
+        </label>
+        <label>Сообщение
+          <textarea name="message" rows="5" required placeholder="Ваше сообщение"></textarea>
+        </label>
+        <button class="btn" type="submit">Отправить</button>
+        <p class="form__status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <p>© <span id="year">2026</span> Егор Корепин. Сайт создан в 2026 году.</p>
+    <div class="footer__contacts">
+      <a href="tel:+79080550187">+7 (908) 055-01-87</a>
+      <a href="mailto:egor08.174@gmail.com">egor08.174@gmail.com</a>
+    </div>
+    <div class="social">
+      <a href="https://vk.ru/id584386673" target="_blank" rel="noopener" aria-label="ВКонтакте">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.8 18c-6 0-9.5-4.1-9.6-11h3c.1 5.1 2.3 7.2 4.1 7.6V7h2.8v4.4c1.7-.2 3.5-2.2 4.1-4.4h2.8a8.3 8.3 0 0 1-3.8 5.5 8.6 8.6 0 0 1 4.4 5.5h-3.1c-.6-2-2.3-3.5-4.4-3.7V18z"/></svg>
+      </a>
+      <a href="https://t.me/ccl011" target="_blank" rel="noopener" aria-label="Telegram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 3.5 2.8 10.7c-1.2.5-1.2 1.2 0 1.5l4.8 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.5c.3-1.3-.5-1.8-1.5-1.4zM8.6 13.4l9.3-5.9c.5-.3.9-.1.5.2l-7.9 7.2-.3 3.3z"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox__close" type="button" aria-label="Закрыть">×</button>
+  <img alt="">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
